@@ -4,6 +4,8 @@ A spinning 3D spiral galaxy in your browser: about 12,000 stars, zero libraries,
 
 *Semesta kecil di dalam browser.*
 
+**Live demo:** https://siamsubekti.github.io/galaksi/
+
 ## Features
 
 - Hand-written 3D: particles are rotated (yaw, pitch, galaxy spin) and perspective-projected onto a 2D canvas each frame
