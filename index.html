@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>galaksi</title>
+  <meta name="description" content="Galaksi spiral 3D di dalam browser. Murni canvas 2D, nol library.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="sky" aria-label="Galaksi spiral interaktif"></canvas>
+
+  <div class="brand">galaksi</div>
+
+  <section class="hero">
+    <h1>Semesta kecil di dalam browser.</h1>
+    <p><span id="star-count">12.000</span> bintang, nol library. Murni canvas 2D dan sedikit trigonometri.</p>
+    <div class="actions">
+      <button id="btn-random" class="btn btn-primary" type="button">Acak galaksi</button>
+      <button id="btn-png" class="btn btn-ghost" type="button">Simpan PNG</button>
+    </div>
+  </section>
+
+  <p class="hint">drag untuk memutar · scroll untuk zoom · klik dua kali untuk reset</p>
+
+  <div class="tools">
+    <div class="panel" id="panel" hidden>
+      <label class="row">
+        <span class="lbl">Bintang <output id="out-count">12.000</output></span>
+        <input id="in-count" type="range" min="2000" max="30000" step="1000" value="12000">
+      </label>
+      <label class="row">
+        <span class="lbl">Lengan <output id="out-arms">4</output></span>
+        <input id="in-arms" type="range" min="2" max="8" step="1" value="4">
+      </label>
+      <label class="row">
+        <span class="lbl">Putaran <output id="out-spin">1.2</output></span>
+        <input id="in-spin" type="range" min="-3" max="3" step="0.1" value="1.2">
+      </label>
+      <label class="row">
+        <span class="lbl">Sebaran <output id="out-randomness">0.35</output></span>
+        <input id="in-randomness" type="range" min="0" max="1" step="0.01" value="0.35">
+      </label>
+      <label class="row">
+        <span class="lbl">Warna inti</span>
+        <input id="in-inside" type="color" value="#ffb46b">
+      </label>
+      <label class="row">
+        <span class="lbl">Warna luar</span>
+        <input id="in-outside" type="color" value="#5a6bff">
+      </label>
+    </div>
+    <button id="btn-toggle" class="btn btn-ghost" type="button" aria-expanded="false" aria-controls="panel">Atur</button>
+  </div>
+
+  <script src="galaxy.js"></script>
+</body>
+</html>
